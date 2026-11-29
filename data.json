@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:59:55.513560+00:00",
+  "updated_at": "2026-11-29T08:14:58.090193+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-11-29T08:00:00+00:00",
-    "outlook": "Now: South-south-west wind 10 mph; visibility good; a little cloud at 1500 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph. At times: South wind 18 mph, gusting 30 mph. Possibly, at times: Visibility moderate, 7000 m; rain, showers.",
+    "outlook": "Now: South wind 12 mph; visibility good; a little cloud at 1500 ft. At times: South-south-west wind 18 mph, gusting 30 mph. Possibly, at times: Visibility moderate, 7000 m; rain, showers.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-11-29T08:00:01.729837+00:00",
+      "checked_at": "2026-11-29T08:15:06.212011+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 10.0,
       "observed_at": "2026-11-29T07:30:00+00:00",
-      "checked_at": "2026-11-29T08:00:05.441301+00:00",
+      "checked_at": "2026-11-29T08:15:09.544972+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 2.2,
       "month_mm": 56.2,
-      "observed_at": "2026-11-29T07:00:00+00:00",
-      "checked_at": "2026-11-29T08:00:06.751184+00:00",
+      "observed_at": "2026-11-29T08:00:00+00:00",
+      "checked_at": "2026-11-29T08:15:10.883170+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-11-29T08:00:00+00:00",
-    "outlook": "Now: South-west wind 7 mph; visibility good; a little cloud at 2000 ft. Possibly, at times: Visibility moderate, 4000 m; mist."
+    "outlook": "Now: South-south-west wind 10 mph; visibility moderate, 6000 m; a little cloud at 2000 ft. Becoming: Visibility good. Possibly, at times: South-west wind 17 mph, gusting 29 mph; visibility moderate, 7000 m."
   }
 }
