@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:44:56.023748+00:00",
+  "updated_at": "2026-11-29T11:59:54.764717+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -9,20 +9,20 @@
     "wind_mph": 17,
     "gust_mph": null,
     "wind_dir": "S",
-    "wind_deg": 170,
+    "wind_deg": 180,
     "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 1004,
     "humidity": 71,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-11-29T11:20:00+00:00",
+    "observed_at": "2026-11-29T12:00:00+00:00",
     "outlook": "Now: South wind 12 mph; visibility good; a little cloud at 1500 ft. Possibly, at times: South-south-west wind 18 mph, gusting 30 mph; visibility moderate, 7000 m; rain, showers. Becoming: South wind 21 mph, gusting 35 mph.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-11-29T11:45:04.136442+00:00",
+      "checked_at": "2026-11-29T12:00:00.461153+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.95,
       "observed_at": "2026-11-29T11:00:00+00:00",
-      "checked_at": "2026-11-29T11:45:14.116416+00:00",
+      "checked_at": "2026-11-29T12:00:07.213966+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 2.4,
       "month_mm": 56.2,
       "observed_at": "2026-11-29T11:00:00+00:00",
-      "checked_at": "2026-11-29T11:45:15.350518+00:00",
+      "checked_at": "2026-11-29T12:00:08.557442+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -60,8 +60,8 @@
     "confidence": "Medium",
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 8,
-    "feels_like": 4,
-    "wind_mph": 16,
+    "feels_like": 5,
+    "wind_mph": 14,
     "gust_mph": null,
     "wind_dir": "SSW",
     "wind_deg": 200,
@@ -71,7 +71,7 @@
     "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-11-29T11:20:00+00:00",
+    "observed_at": "2026-11-29T12:00:00+00:00",
     "outlook": "Now: South-south-west wind 10 mph; visibility good; a little cloud at 4000 ft. Possibly, at times: South-west wind 17 mph, gusting 29 mph; visibility moderate, 8000 m; light showers."
   }
 }
