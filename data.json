@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:59:53.662407+00:00",
+  "updated_at": "2026-11-29T03:14:55.011251+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-11-29T03:00:06.012574+00:00",
+      "checked_at": "2026-11-29T03:15:02.380164+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2026-11-29T03:00:08.654354+00:00",
+      "checked_at": "2026-11-29T03:15:05.438060+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 10.0,
       "observed_at": "2026-11-29T02:30:00+00:00",
-      "checked_at": "2026-11-29T03:00:09.815497+00:00",
+      "checked_at": "2026-11-29T03:15:07.000277+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 2.2,
       "month_mm": 56.2,
       "observed_at": "2026-11-29T02:00:00+00:00",
-      "checked_at": "2026-11-29T03:00:11.270061+00:00",
+      "checked_at": "2026-11-29T03:15:08.306503+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
