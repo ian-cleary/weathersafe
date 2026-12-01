@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:59:55.067860+00:00",
+  "updated_at": "2026-12-01T23:14:56.006872+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-01T23:00:00+00:00",
-    "outlook": "Now: West-south-west wind 14 mph; visibility good; scattered cloud at 2000 ft. Possibly, at times: West-south-west wind 17 mph, gusting 29 mph. Possibly, at times: Visibility moderate, 8000 m; light showers.",
+    "outlook": "Now: West-south-west wind 14 mph; visibility good; scattered cloud at 3000 ft. Possibly, at times: West-south-west wind 17 mph, gusting 29 mph; visibility moderate, 8000 m; light showers.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-01T23:00:03.803635+00:00",
+      "checked_at": "2026-12-01T23:15:14.823119+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.95,
       "observed_at": "2026-12-01T22:30:00+00:00",
-      "checked_at": "2026-12-01T23:00:08.625600+00:00",
+      "checked_at": "2026-12-01T23:15:19.359605+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 5.4,
       "month_mm": 58.2,
       "observed_at": "2026-12-01T22:00:00+00:00",
-      "checked_at": "2026-12-01T23:00:10.053580+00:00",
+      "checked_at": "2026-12-01T23:15:20.819847+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Cloudy",
     "glyph": "cloud",
     "observed_at": "2026-12-01T23:00:00+00:00",
-    "outlook": "Now: South-south-west wind 21 mph, gusting 32 mph; visibility good; broken cloud at 2000 ft. At times: Broken cloud at 1000 ft. Possibly, at times: Visibility moderate, 7000 m; rain; broken cloud at 800 ft. Becoming: North wind 10 mph; broken cloud at 1400 ft. At times: Visibility moderate, 7000 m; rain; broken cloud at 800 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 400 ft."
+    "outlook": "Now: South-south-west wind 21 mph, gusting 32 mph; visibility good; scattered cloud at 2000 ft. At times: Broken cloud at 1000 ft. Possibly, at times: Visibility moderate, 7000 m; rain; broken cloud at 800 ft. Becoming: North wind 10 mph; broken cloud at 1400 ft. At times: Visibility moderate, 7000 m; rain; broken cloud at 800 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 400 ft."
   }
 }
