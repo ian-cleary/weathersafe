@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:00:05.699510+00:00",
+  "updated_at": "2026-12-02T08:14:52.670238+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-02T08:00:30.768222+00:00",
+      "checked_at": "2026-12-02T08:15:01.800729+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.95,
       "observed_at": "2026-12-02T07:30:00+00:00",
-      "checked_at": "2026-12-02T08:00:34.547610+00:00",
+      "checked_at": "2026-12-02T08:15:06.405119+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 5.4,
       "month_mm": 58.2,
-      "observed_at": "2026-12-02T07:00:00+00:00",
-      "checked_at": "2026-12-02T08:00:35.963635+00:00",
+      "observed_at": "2026-12-02T08:00:00+00:00",
+      "checked_at": "2026-12-02T08:15:07.972573+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -66,7 +66,7 @@
     "wind_dir": "NW",
     "wind_deg": 310,
     "rain_mm": 0.0,
-    "rain_now": true,
+    "rain_now": false,
     "pressure_hpa": 1019,
     "humidity": 94,
     "condition": "Light rain",
