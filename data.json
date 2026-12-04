@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:59:53.241603+00:00",
+  "updated_at": "2026-12-04T17:14:52.782510+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-04T17:00:00+00:00",
-    "outlook": "Now: South wind 10 mph; visibility good; a little cloud at 3500 ft.",
+    "outlook": "Now: South wind 10 mph; visibility good; a little cloud at 2500 ft. Possibly, at times: South wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-04T17:00:33.095985+00:00",
+      "checked_at": "2026-12-04T17:15:15.112537+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.75,
       "observed_at": "2026-12-04T16:30:00+00:00",
-      "checked_at": "2026-12-04T17:00:37.773079+00:00",
+      "checked_at": "2026-12-04T17:15:18.439388+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.4,
       "month_mm": 5.6,
-      "observed_at": "2026-12-04T16:00:00+00:00",
-      "checked_at": "2026-12-04T17:00:39.353683+00:00",
+      "observed_at": "2026-12-04T17:00:00+00:00",
+      "checked_at": "2026-12-04T17:15:19.770459+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Fog",
     "glyph": "fog",
     "observed_at": "2026-12-04T17:00:00+00:00",
-    "outlook": "Now: South wind 8 mph; visibility good; scattered cloud at 500 ft. At times: Visibility moderate, 3000 m; light drizzle, mist; broken cloud at 300 ft. Possibly, at times: Visibility poor, only 1000 m; broken cloud at 100 ft. Becoming: Visibility poor, only 300 m; fog."
+    "outlook": "Now: South wind 8 mph; visibility moderate, 6000 m; broken cloud at 3000 ft. Becoming: Visibility poor, only 300 m; fog."
   }
 }
