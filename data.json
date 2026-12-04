@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:14:54.225659+00:00",
+  "updated_at": "2026-12-04T07:29:49.997032+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -9,20 +9,20 @@
     "wind_mph": 8,
     "gust_mph": null,
     "wind_dir": "S",
-    "wind_deg": 180,
+    "wind_deg": 190,
     "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 1032,
     "humidity": 75,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-04T07:00:00+00:00",
+    "observed_at": "2026-12-04T07:20:00+00:00",
     "outlook": "Now: South wind 10 mph; visibility good.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-04T07:15:02.191161+00:00",
+      "checked_at": "2026-12-04T07:29:57.461796+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.63,
-      "tpeak_s": 4.9,
-      "tz_s": 3.5,
-      "dir_deg": 153,
+      "hs_m": 0.69,
+      "tpeak_s": 4.7,
+      "tz_s": 3.4,
+      "dir_deg": 150,
       "dir": "SSE",
       "sea_temp_c": 9.8,
-      "observed_at": "2026-12-04T06:30:00+00:00",
-      "checked_at": "2026-12-04T07:15:07.040627+00:00",
+      "observed_at": "2026-12-04T07:00:00+00:00",
+      "checked_at": "2026-12-04T07:30:07.003186+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 0.2,
       "month_mm": 5.6,
       "observed_at": "2026-12-04T07:00:00+00:00",
-      "checked_at": "2026-12-04T07:15:08.840551+00:00",
+      "checked_at": "2026-12-04T07:30:08.689525+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,17 +61,17 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 9,
     "feels_like": 9,
-    "wind_mph": 3,
+    "wind_mph": 2,
     "gust_mph": null,
-    "wind_dir": "E",
-    "wind_deg": 80,
+    "wind_dir": "ENE",
+    "wind_deg": 70,
     "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1037,
     "humidity": 100,
     "condition": "Fog",
     "glyph": "fog",
-    "observed_at": "2026-12-04T07:00:00+00:00",
+    "observed_at": "2026-12-04T07:20:00+00:00",
     "outlook": "Now: East-north-east wind 5 mph; visibility moderate, 3000 m; mist, light drizzle, fog; broken cloud at 0 ft. At times: Visibility good; broken cloud at 300 ft."
   }
 }
