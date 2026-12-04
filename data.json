@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-04T14:14:55.092967+00:00",
+  "updated_at": "2026-12-04T14:29:52.098924+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
-    "temp": 7,
-    "feels_like": 4,
-    "wind_mph": 12,
+    "temp": 8,
+    "feels_like": 5,
+    "wind_mph": 13,
     "gust_mph": null,
     "wind_dir": "S",
     "wind_deg": 190,
     "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 1030,
-    "humidity": 76,
-    "condition": "Clear",
-    "glyph": "clear",
-    "observed_at": "2026-12-04T14:00:00+00:00",
+    "humidity": 71,
+    "condition": "Cloudy",
+    "glyph": "cloud",
+    "observed_at": "2026-12-04T14:20:00+00:00",
     "outlook": "Now: South wind 10 mph; visibility good; a little cloud at 3500 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-04T14:15:04.600975+00:00",
+      "checked_at": "2026-12-04T14:30:06.542047+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 1.3,
-      "tpeak_s": 5.1,
-      "tz_s": 4.3,
-      "dir_deg": 158,
+      "hs_m": 1.39,
+      "tpeak_s": 5.4,
+      "tz_s": 4.4,
+      "dir_deg": 149,
       "dir": "SSE",
-      "sea_temp_c": 9.75,
-      "observed_at": "2026-12-04T13:30:00+00:00",
-      "checked_at": "2026-12-04T14:15:35.970415+00:00",
+      "sea_temp_c": 9.7,
+      "observed_at": "2026-12-04T14:00:00+00:00",
+      "checked_at": "2026-12-04T14:30:15.331277+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 0.4,
       "month_mm": 5.6,
       "observed_at": "2026-12-04T14:00:00+00:00",
-      "checked_at": "2026-12-04T14:15:37.552952+00:00",
+      "checked_at": "2026-12-04T14:30:16.784248+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,7 +61,7 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 11,
     "feels_like": 11,
-    "wind_mph": 6,
+    "wind_mph": 8,
     "gust_mph": null,
     "wind_dir": "S",
     "wind_deg": 170,
@@ -71,7 +71,7 @@
     "humidity": 100,
     "condition": "Fog",
     "glyph": "fog",
-    "observed_at": "2026-12-04T14:00:00+00:00",
+    "observed_at": "2026-12-04T14:20:00+00:00",
     "outlook": "Now: South wind 8 mph; visibility good; scattered cloud at 500 ft. At times: Visibility moderate, 3000 m; light drizzle, mist; broken cloud at 300 ft. Possibly, at times: Visibility poor, only 1000 m; broken cloud at 100 ft. Becoming: Visibility poor, only 300 m; fog."
   }
 }
