@@ -1,28 +1,15 @@
 {
-  "updated_at": "2026-12-05T14:44:56.635114+00:00",
+  "updated_at": "2026-12-05T15:00:07.187518+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
-    "temp": 7,
-    "feels_like": 4,
-    "wind_mph": 9,
-    "gust_mph": null,
-    "wind_dir": "WNW",
-    "wind_deg": 290,
-    "rain_mm": null,
-    "rain_now": false,
-    "pressure_hpa": 1032,
-    "humidity": 87,
-    "condition": "Clear",
-    "glyph": "clear",
-    "observed_at": "2026-12-05T14:20:00+00:00",
     "outlook": "Now: West-north-west wind 12 mph; visibility good; scattered cloud at 3000 ft. Possibly, at times: North-west wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-05T14:45:31.243449+00:00",
+      "checked_at": "2026-12-05T15:00:29.798841+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +21,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.78,
-      "tpeak_s": 6.9,
+      "hs_m": 0.73,
+      "tpeak_s": 6.7,
       "tz_s": 4.7,
-      "dir_deg": 152,
-      "dir": "SSE",
+      "dir_deg": 120,
+      "dir": "ESE",
       "sea_temp_c": 9.75,
-      "observed_at": "2026-12-05T14:00:00+00:00",
-      "checked_at": "2026-12-05T14:45:34.530908+00:00",
+      "observed_at": "2026-12-05T14:30:00+00:00",
+      "checked_at": "2026-12-05T15:00:32.996905+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +37,7 @@
       "rain_36h_mm": 1.6,
       "month_mm": 5.8,
       "observed_at": "2026-12-05T14:00:00+00:00",
-      "checked_at": "2026-12-05T14:45:35.948738+00:00",
+      "checked_at": "2026-12-05T15:00:34.282774+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
