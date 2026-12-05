@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:59:50.436288+00:00",
+  "updated_at": "2026-12-05T11:14:50.981465+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-05T11:00:07.182221+00:00",
+      "checked_at": "2026-12-05T11:15:01.338706+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.7,
       "observed_at": "2026-12-05T10:30:00+00:00",
-      "checked_at": "2026-12-05T11:00:12.212307+00:00",
+      "checked_at": "2026-12-05T11:15:07.709302+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 1.6,
       "month_mm": 5.8,
-      "observed_at": "2026-12-05T10:00:00+00:00",
-      "checked_at": "2026-12-05T11:00:13.574096+00:00",
+      "observed_at": "2026-12-05T11:00:00+00:00",
+      "checked_at": "2026-12-05T11:15:09.218147+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Partly cloudy",
     "glyph": "partly",
     "observed_at": "2026-12-05T11:00:00+00:00",
-    "outlook": "Now: South wind 8 mph; visibility moderate, 6000 m; broken cloud at 300 ft. At times: Visibility poor, only 1200 m; mist; broken cloud at 100 ft. Becoming: Visibility good; a little cloud at 700 ft. Possibly, at times: Visibility moderate, 4000 m; mist. Possibly, at times: Visibility moderate, 8000 m; broken cloud at 700 ft. At times: Visibility moderate, 9000 m."
+    "outlook": "Now: South wind 8 mph; visibility moderate, 6000 m; broken cloud at 800 ft. At times: Visibility good; scattered cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; light drizzle, mist; broken cloud at 400 ft. Possibly, at times: Visibility moderate, 3000 m; mist; broken cloud at 500 ft."
   }
 }
