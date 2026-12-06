@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:59:54.306845+00:00",
+  "updated_at": "2026-12-06T20:14:52.378971+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-06T20:00:00+00:00",
-    "outlook": "Now: South wind 10 mph; visibility good; a little cloud at 3000 ft. At times: Visibility moderate, 7000 m; light rain. At times: Visibility moderate, 7000 m; rain; broken cloud at 1400 ft.",
+    "outlook": "Now: South wind 10 mph; visibility good; a little cloud at 3000 ft. At times: Visibility moderate, 7000 m; light rain. At times: Visibility moderate, 6000 m; rain; broken cloud at 800 ft. Possibly, at times: Broken cloud at 600 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-06T20:00:01.734072+00:00",
+      "checked_at": "2026-12-06T20:14:58.822692+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.65,
       "observed_at": "2026-12-06T19:30:00+00:00",
-      "checked_at": "2026-12-06T20:00:06.377387+00:00",
+      "checked_at": "2026-12-06T20:15:06.652977+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 1.2,
       "month_mm": 6.8,
-      "observed_at": "2026-12-06T19:00:00+00:00",
-      "checked_at": "2026-12-06T20:00:07.669222+00:00",
+      "observed_at": "2026-12-06T20:00:00+00:00",
+      "checked_at": "2026-12-06T20:15:07.989382+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Fog",
     "glyph": "fog",
     "observed_at": "2026-12-06T20:00:00+00:00",
-    "outlook": "Now: South wind 6 mph; visibility moderate, 4000 m; mist; scattered cloud at 600 ft. At times: Visibility poor, only 1400 m; mist, fog; broken cloud at 100 ft."
+    "outlook": "Now: East-north-east wind 6 mph; visibility moderate, 4000 m; mist; scattered cloud at 600 ft. At times: Visibility poor, only 300 m; fog; broken cloud at 0 ft. At times: Visibility poor, only 1400 m; broken cloud at 200 ft."
   }
 }
