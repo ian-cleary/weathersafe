@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:14:53.862878+00:00",
+  "updated_at": "2026-12-06T06:29:52.189157+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -9,20 +9,20 @@
     "wind_mph": 6,
     "gust_mph": null,
     "wind_dir": "W",
-    "wind_deg": 270,
+    "wind_deg": 260,
     "rain_mm": null,
     "rain_now": false,
-    "pressure_hpa": 1040,
+    "pressure_hpa": 1041,
     "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-06T06:00:00+00:00",
+    "observed_at": "2026-12-06T06:20:00+00:00",
     "outlook": "Now: South-west wind 6 mph; visibility good; a little cloud at 3000 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-06T06:15:06.641842+00:00",
+      "checked_at": "2026-12-06T06:30:05.081969+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.31,
-      "tpeak_s": null,
-      "tz_s": 4.1,
-      "dir_deg": null,
-      "dir": null,
-      "sea_temp_c": 9.7,
-      "observed_at": "2026-12-06T05:30:00+00:00",
-      "checked_at": "2026-12-06T06:15:11.244170+00:00",
+      "hs_m": 0.3,
+      "tpeak_s": 6.5,
+      "tz_s": 3.7,
+      "dir_deg": 149,
+      "dir": "SSE",
+      "sea_temp_c": 9.65,
+      "observed_at": "2026-12-06T06:00:00+00:00",
+      "checked_at": "2026-12-06T06:30:09.677537+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 1.6,
       "month_mm": 6.8,
-      "observed_at": "2026-12-06T05:00:00+00:00",
-      "checked_at": "2026-12-06T06:15:12.934078+00:00",
+      "observed_at": "2026-12-06T06:00:00+00:00",
+      "checked_at": "2026-12-06T06:30:11.364254+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -64,14 +64,14 @@
     "wind_mph": 7,
     "gust_mph": null,
     "wind_dir": "NE",
-    "wind_deg": 50,
+    "wind_deg": 40,
     "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1040,
     "humidity": 100,
     "condition": "Light rain",
     "glyph": "rain",
-    "observed_at": "2026-12-06T06:00:00+00:00",
-    "outlook": "Now: North-north-east wind 6 mph; visibility moderate, 3000 m; mist; broken cloud at 300 ft. At times: Visibility poor, only 300 m; drizzle, fog; broken cloud at 100 ft. Becoming: Visibility moderate, 8000 m; broken cloud at 800 ft. Possibly, at times: Visibility moderate, 4000 m; light drizzle, mist; broken cloud at 400 ft."
+    "observed_at": "2026-12-06T06:20:00+00:00",
+    "outlook": "Now: North-north-east wind 6 mph; visibility moderate, 3000 m; light drizzle, mist; broken cloud at 500 ft. At times: Visibility poor, only 300 m; drizzle, fog; broken cloud at 100 ft. Becoming: Visibility moderate, 8000 m; broken cloud at 800 ft. Possibly, at times: Visibility moderate, 4000 m; light drizzle, mist; broken cloud at 400 ft."
   }
 }
