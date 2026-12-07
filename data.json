@@ -1,15 +1,28 @@
 {
-  "updated_at": "2026-12-07T10:59:57.815450+00:00",
+  "updated_at": "2026-12-07T11:14:49.859737+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
+    "temp": 9,
+    "feels_like": 9,
+    "wind_mph": 3,
+    "gust_mph": null,
+    "wind_dir": "S",
+    "wind_deg": 190,
+    "rain_mm": null,
+    "rain_now": false,
+    "pressure_hpa": 1032,
+    "humidity": 93,
+    "condition": "Cloudy",
+    "glyph": "cloud",
+    "observed_at": "2026-12-07T11:00:00+00:00",
     "outlook": "Now: South-west wind 5 mph; visibility good; broken cloud at 2000 ft. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Broken cloud at 800 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-07T11:00:43.647828+00:00",
+      "checked_at": "2026-12-07T11:15:24.580471+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -24,11 +37,11 @@
       "hs_m": 0.63,
       "tpeak_s": 6.5,
       "tz_s": 4.6,
-      "dir_deg": 145,
-      "dir": "SE",
+      "dir_deg": 152,
+      "dir": "SSE",
       "sea_temp_c": 9.8,
-      "observed_at": "2026-12-07T10:00:00+00:00",
-      "checked_at": "2026-12-07T11:00:50.796539+00:00",
+      "observed_at": "2026-12-07T10:30:00+00:00",
+      "checked_at": "2026-12-07T11:15:31.203917+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -36,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 2.4,
       "month_mm": 7.6,
-      "observed_at": "2026-12-07T10:00:00+00:00",
-      "checked_at": "2026-12-07T11:00:52.285262+00:00",
+      "observed_at": "2026-12-07T11:00:00+00:00",
+      "checked_at": "2026-12-07T11:15:33.831727+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -59,6 +72,6 @@
     "condition": "Cloudy",
     "glyph": "cloud",
     "observed_at": "2026-12-07T11:00:00+00:00",
-    "outlook": "Now: West-south-west wind 10 mph; visibility moderate, 8000 m; broken cloud at 1000 ft. Becoming: Visibility good; broken cloud at 2400 ft."
+    "outlook": "Now: South-west wind 8 mph; visibility good; broken cloud at 2000 ft."
   }
 }
