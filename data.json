@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:59:49.621431+00:00",
+  "updated_at": "2026-12-07T08:14:52.604715+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Cloudy",
     "glyph": "cloud",
     "observed_at": "2026-12-07T08:00:00+00:00",
-    "outlook": "Now: South-south-west wind 5 mph; visibility good; broken cloud at 2000 ft. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Broken cloud at 800 ft.",
+    "outlook": "Now: South-west wind 5 mph; visibility good; broken cloud at 2000 ft. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Broken cloud at 800 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-07T07:59:59.184283+00:00",
+      "checked_at": "2026-12-07T08:15:07.182126+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,16 +41,16 @@
       "dir": "SE",
       "sea_temp_c": 9.75,
       "observed_at": "2026-12-07T07:30:00+00:00",
-      "checked_at": "2026-12-07T08:00:05.856854+00:00",
+      "checked_at": "2026-12-07T08:15:10.901756+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 2.6,
+      "rain_36h_mm": 2.4,
       "month_mm": 7.6,
-      "observed_at": "2026-12-07T07:00:00+00:00",
-      "checked_at": "2026-12-07T08:00:07.426946+00:00",
+      "observed_at": "2026-12-07T08:00:00+00:00",
+      "checked_at": "2026-12-07T08:15:12.820548+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Cloudy",
     "glyph": "cloud",
     "observed_at": "2026-12-07T08:00:00+00:00",
-    "outlook": "Now: South-west wind 8 mph; visibility good; broken cloud at 2200 ft. At times: Visibility moderate, 9000 m. Possibly, at times: Visibility moderate, 4000 m; mist."
+    "outlook": "Now: South-west wind 8 mph; visibility good; broken cloud at 2000 ft."
   }
 }
