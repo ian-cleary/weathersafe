@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:00:06.701700+00:00",
+  "updated_at": "2026-12-09T01:14:52.171788+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Cloudy",
     "glyph": "cloud",
     "observed_at": "2026-12-09T01:00:00+00:00",
-    "outlook": "Now: West wind 21 mph, gusting 35 mph; visibility good; broken cloud at 2500 ft. Possibly, at times: Visibility moderate, 6000 m; light showers; broken cloud at 1200 ft. Possibly, at times: West-north-west wind 29 mph, gusting 46 mph; visibility moderate, 4000 m; showers.",
+    "outlook": "Now: West wind 21 mph, gusting 35 mph; visibility good; broken cloud at 2500 ft. Possibly, at times: Visibility moderate, 6000 m; light showers; broken cloud at 1200 ft. Possibly, at times: West-north-west wind 29 mph, gusting 46 mph; visibility moderate, 4000 m; showers; broken cloud at 900 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-09T01:00:17.098774+00:00",
+      "checked_at": "2026-12-09T01:14:58.469559+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "WNW",
       "sea_temp_c": 9.8,
       "observed_at": "2026-12-09T00:30:00+00:00",
-      "checked_at": "2026-12-09T01:00:20.608823+00:00",
+      "checked_at": "2026-12-09T01:15:06.096580+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 5.8,
       "month_mm": 13.8,
       "observed_at": "2026-12-09T00:00:00+00:00",
-      "checked_at": "2026-12-09T01:00:21.988539+00:00",
+      "checked_at": "2026-12-09T01:15:07.551069+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,7 +65,7 @@
     "gust_mph": null,
     "wind_dir": "WSW",
     "wind_deg": 240,
-    "rain_mm": 0.2,
+    "rain_mm": 0.0,
     "rain_now": true,
     "pressure_hpa": 1024,
     "humidity": 94,
