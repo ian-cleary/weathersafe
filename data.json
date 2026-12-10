@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:59:59.499999+00:00",
+  "updated_at": "2026-12-10T08:15:03.419574+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Light rain",
     "glyph": "rain",
     "observed_at": "2026-12-10T08:00:00+00:00",
-    "outlook": "Now: East wind 12 mph; visibility good; broken cloud at 1500 ft. At times: Visibility moderate, 4000 m; broken cloud at 800 ft. Possibly, at times: Visibility poor, only 2500 m; -rasn; broken cloud at 400 ft. Becoming: North-north-west wind 10 mph.",
+    "outlook": "Now: North-east wind 12 mph; visibility good; broken cloud at 800 ft. Becoming: North-north-west wind 12 mph; scattered cloud at 4000 ft. At times: Visibility moderate, 8000 m; rain. Possibly, at times: Visibility moderate, 4000 m. Possibly, at times: North-north-west wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions all PM sailings may be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-10T08:00:22.539645+00:00",
+      "checked_at": "2026-12-10T08:15:34.852546+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,16 +41,16 @@
       "dir": "ENE",
       "sea_temp_c": 9.85,
       "observed_at": "2026-12-10T07:30:00+00:00",
-      "checked_at": "2026-12-10T08:00:26.088892+00:00",
+      "checked_at": "2026-12-10T08:15:42.683151+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 18.4,
+      "rain_36h_mm": 19.0,
       "month_mm": 19.0,
-      "observed_at": "2026-12-10T07:00:00+00:00",
-      "checked_at": "2026-12-10T08:00:27.620892+00:00",
+      "observed_at": "2026-12-10T08:00:00+00:00",
+      "checked_at": "2026-12-10T08:15:43.958744+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
