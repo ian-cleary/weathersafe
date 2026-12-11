@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-11T11:00:00.870663+00:00",
+  "updated_at": "2026-12-11T11:14:49.817070+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
-    "temp": 5,
-    "feels_like": 1,
-    "wind_mph": 15,
+    "temp": 4,
+    "feels_like": 2,
+    "wind_mph": 6,
     "gust_mph": null,
-    "wind_dir": "NNW",
-    "wind_deg": 330,
+    "wind_dir": "WNW",
+    "wind_deg": 300,
     "rain_mm": null,
-    "rain_now": true,
-    "pressure_hpa": 1017,
+    "rain_now": false,
+    "pressure_hpa": 1018,
     "humidity": 87,
-    "condition": "Light rain",
-    "glyph": "rain",
-    "observed_at": "2026-12-11T07:20:00+00:00",
-    "outlook": "Now: West-north-west wind 8 mph; visibility good; scattered cloud at 3000 ft.",
+    "condition": "Partly cloudy",
+    "glyph": "partly",
+    "observed_at": "2026-12-11T11:00:00+00:00",
+    "outlook": "Now: West wind 7 mph; visibility good; scattered cloud at 3500 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-11T11:00:29.635499+00:00",
+      "checked_at": "2026-12-11T11:14:56.589518+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "E",
       "sea_temp_c": 9.7,
       "observed_at": "2026-12-11T10:30:00+00:00",
-      "checked_at": "2026-12-11T11:00:33.144584+00:00",
+      "checked_at": "2026-12-11T11:15:01.041454+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 16.8,
       "month_mm": 19.0,
       "observed_at": "2026-12-10T20:00:00+00:00",
-      "checked_at": "2026-12-11T11:00:34.530949+00:00",
+      "checked_at": "2026-12-11T11:15:02.530986+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-11T11:00:00+00:00",
-    "outlook": "Now: West-north-west wind 9 mph; visibility good."
+    "outlook": "Now: West-north-west wind 10 mph; visibility good; a little cloud at 3500 ft."
   }
 }
