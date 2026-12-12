@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:14:49.295191+00:00",
+  "updated_at": "2026-12-12T02:29:49.428749+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -8,21 +8,21 @@
     "feels_like": 0,
     "wind_mph": 5,
     "gust_mph": null,
-    "wind_dir": "WSW",
-    "wind_deg": 240,
+    "wind_dir": "SSW",
+    "wind_deg": 200,
     "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 1016,
     "humidity": 81,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-12T02:00:00+00:00",
+    "observed_at": "2026-12-12T02:20:00+00:00",
     "outlook": "Now: West-south-west wind 6 mph; visibility good; a little cloud at 4500 ft. Becoming: South-south-east wind 12 mph. At times: Visibility moderate, 6000 m; rain.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-12T02:15:09.662500+00:00",
+      "checked_at": "2026-12-12T02:30:09.822422+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -35,22 +35,22 @@
     },
     "waves": {
       "hs_m": 0.46,
-      "tpeak_s": 8.0,
-      "tz_s": 5.1,
-      "dir_deg": 97,
+      "tpeak_s": 11.8,
+      "tz_s": 5.0,
+      "dir_deg": 98,
       "dir": "E",
-      "sea_temp_c": 9.75,
-      "observed_at": "2026-12-12T01:30:00+00:00",
-      "checked_at": "2026-12-12T02:15:16.335420+00:00",
+      "sea_temp_c": 9.7,
+      "observed_at": "2026-12-12T02:00:00+00:00",
+      "checked_at": "2026-12-12T02:30:14.216165+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 1.6,
+      "rain_36h_mm": 1.8,
       "month_mm": 37.0,
       "observed_at": "2026-12-12T02:00:00+00:00",
-      "checked_at": "2026-12-12T02:15:17.544911+00:00",
+      "checked_at": "2026-12-12T02:30:15.426588+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -71,7 +71,7 @@
     "humidity": 93,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-12T02:00:00+00:00",
+    "observed_at": "2026-12-12T02:20:00+00:00",
     "outlook": "Now: South-west wind 7 mph; visibility good; a little cloud at 3000 ft. Possibly, at times: Visibility moderate, 8000 m."
   }
 }
