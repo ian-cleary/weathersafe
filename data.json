@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:59:50.245793+00:00",
+  "updated_at": "2026-12-13T11:14:48.466272+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,12 +17,12 @@
     "condition": "Partly cloudy",
     "glyph": "partly",
     "observed_at": "2026-12-13T11:00:00+00:00",
-    "outlook": "Now: West wind 14 mph; visibility good; scattered cloud at 3000 ft. Possibly, at times: Visibility moderate, 6000 m; showers. Possibly, at times: West wind 17 mph, gusting 29 mph. Becoming: South wind 10 mph.",
+    "outlook": "Now: West wind 14 mph; visibility good; scattered cloud at 3000 ft. Possibly, at times: Visibility moderate, 6000 m; showers. Becoming: South wind 10 mph. Possibly, at times: Visibility moderate, 6000 m; light rain; broken cloud at 800 ft.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-13T11:00:33.396742+00:00",
+      "checked_at": "2026-12-13T11:14:59.542156+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": null,
       "sea_temp_c": 9.35,
       "observed_at": "2026-12-13T10:30:00+00:00",
-      "checked_at": "2026-12-13T11:00:37.194098+00:00",
+      "checked_at": "2026-12-13T11:15:06.231675+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 16.6,
       "month_mm": 38.8,
-      "observed_at": "2026-12-13T10:00:00+00:00",
-      "checked_at": "2026-12-13T11:00:38.691579+00:00",
+      "observed_at": "2026-12-13T11:00:00+00:00",
+      "checked_at": "2026-12-13T11:15:07.421264+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,13 +65,13 @@
     "gust_mph": null,
     "wind_dir": "WSW",
     "wind_deg": 250,
-    "rain_mm": null,
+    "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1015,
     "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-13T11:00:00+00:00",
-    "outlook": "Now: West wind 14 mph; visibility good; a little cloud at 3000 ft."
+    "outlook": "Now: West-south-west wind 14 mph; visibility good; a little cloud at 3000 ft. Possibly, at times: Visibility moderate, 8000 m; light rain."
   }
 }
