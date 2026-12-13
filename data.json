@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:59:48.851601+00:00",
+  "updated_at": "2026-12-13T20:14:48.907071+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-13T20:00:03.018746+00:00",
+      "checked_at": "2026-12-13T20:14:54.895106+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "E",
       "sea_temp_c": 9.55,
       "observed_at": "2026-12-13T19:30:00+00:00",
-      "checked_at": "2026-12-13T20:00:09.921774+00:00",
+      "checked_at": "2026-12-13T20:14:59.108726+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 16.8,
       "month_mm": 38.8,
       "observed_at": "2026-12-13T19:00:00+00:00",
-      "checked_at": "2026-12-13T20:00:11.312133+00:00",
+      "checked_at": "2026-12-13T20:15:00.646210+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-13T20:00:00+00:00",
-    "outlook": "Now: West-south-west wind 14 mph; visibility good; a little cloud at 2000 ft. Possibly, at times: Visibility moderate, 8000 m; light rain; broken cloud at 1400 ft. At times: Visibility moderate, 6000 m; broken cloud at 600 ft."
+    "outlook": "Now: South-west wind 14 mph; visibility good; a little cloud at 2000 ft. Possibly, at times: Visibility moderate, 8000 m; light rain; broken cloud at 1400 ft. At times: Visibility moderate, 6000 m; broken cloud at 600 ft. Possibly, at times: South-west wind 17 mph, gusting 29 mph."
   }
 }
