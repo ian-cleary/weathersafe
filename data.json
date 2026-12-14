@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:29:48.601425+00:00",
+  "updated_at": "2026-12-14T06:44:48.722104+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-14T06:30:14.733769+00:00",
+      "checked_at": "2026-12-14T06:44:57.347942+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "ESE",
       "sea_temp_c": 9.5,
       "observed_at": "2026-12-14T06:00:00+00:00",
-      "checked_at": "2026-12-14T06:30:19.790278+00:00",
+      "checked_at": "2026-12-14T06:45:06.667748+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 8.4,
       "month_mm": 53.4,
       "observed_at": "2026-12-14T06:00:00+00:00",
-      "checked_at": "2026-12-14T06:30:21.117795+00:00",
+      "checked_at": "2026-12-14T06:45:08.020166+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,17 +61,17 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 9,
     "feels_like": 6,
-    "wind_mph": 14,
+    "wind_mph": 15,
     "gust_mph": null,
     "wind_dir": "SSW",
     "wind_deg": 210,
-    "rain_mm": 0.0,
-    "rain_now": false,
-    "pressure_hpa": 1015,
-    "humidity": 93,
+    "rain_mm": 0.2,
+    "rain_now": true,
+    "pressure_hpa": 1014,
+    "humidity": 100,
     "condition": "Light rain",
     "glyph": "rain",
-    "observed_at": "2026-12-14T06:00:00+00:00",
+    "observed_at": "2026-12-14T06:20:00+00:00",
     "outlook": "Now: South-west wind 12 mph; visibility good; a little cloud at 2000 ft. At times: Visibility moderate, 8000 m; light rain. Possibly, at times: Visibility moderate, 6000 m; broken cloud at 700 ft. Possibly, at times: Broken cloud at 1500 ft."
   }
 }
