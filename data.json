@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:14:48.323665+00:00",
+  "updated_at": "2026-12-14T15:29:48.408384+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -8,21 +8,21 @@
     "feels_like": 11,
     "wind_mph": 7,
     "gust_mph": null,
-    "wind_dir": "WSW",
-    "wind_deg": 240,
+    "wind_dir": "SW",
+    "wind_deg": 230,
     "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 1002,
-    "humidity": 94,
+    "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-14T15:00:00+00:00",
+    "observed_at": "2026-12-14T15:20:00+00:00",
     "outlook": "Now: South wind 10 mph; visibility good; scattered cloud at 2800 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "disrupted",
       "detail": "The 06:30 sailing from Stromness to Scrabster will now depart at the later time of 08:30. ETA in Scrabster is 10:15, subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-14T15:15:10.808518+00:00",
+      "checked_at": "2026-12-14T15:30:18.556039+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.89,
-      "tpeak_s": 7.4,
+      "hs_m": 0.92,
+      "tpeak_s": 8.0,
       "tz_s": 4.6,
-      "dir_deg": 117,
+      "dir_deg": 105,
       "dir": "ESE",
       "sea_temp_c": 9.5,
-      "observed_at": "2026-12-14T14:30:00+00:00",
-      "checked_at": "2026-12-14T15:15:14.028866+00:00",
+      "observed_at": "2026-12-14T15:00:00+00:00",
+      "checked_at": "2026-12-14T15:30:21.950348+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 4.8,
       "month_mm": 53.4,
       "observed_at": "2026-12-14T15:00:00+00:00",
-      "checked_at": "2026-12-14T15:15:15.658820+00:00",
+      "checked_at": "2026-12-14T15:30:23.481867+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
