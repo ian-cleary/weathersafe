@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:14:47.984525+00:00",
+  "updated_at": "2026-12-14T05:29:48.589822+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -14,15 +14,15 @@
     "rain_now": false,
     "pressure_hpa": 1000,
     "humidity": 87,
-    "condition": "Cloudy",
-    "glyph": "cloud",
-    "observed_at": "2026-12-14T05:00:00+00:00",
+    "condition": "Clear",
+    "glyph": "clear",
+    "observed_at": "2026-12-14T05:20:00+00:00",
     "outlook": "Now: South wind 14 mph; visibility good; scattered cloud at 3000 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-14T05:14:54.877413+00:00",
+      "checked_at": "2026-12-14T05:30:09.079194+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 1.56,
+      "hs_m": 1.7,
       "tpeak_s": 9.5,
-      "tz_s": 4.8,
-      "dir_deg": 104,
+      "tz_s": 5.0,
+      "dir_deg": 111,
       "dir": "ESE",
       "sea_temp_c": 9.55,
-      "observed_at": "2026-12-14T04:30:00+00:00",
-      "checked_at": "2026-12-14T05:14:57.855938+00:00",
+      "observed_at": "2026-12-14T05:00:00+00:00",
+      "checked_at": "2026-12-14T05:30:13.282047+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 8.4,
       "month_mm": 53.4,
       "observed_at": "2026-12-14T05:00:00+00:00",
-      "checked_at": "2026-12-14T05:14:59.095707+00:00",
+      "checked_at": "2026-12-14T05:30:14.547477+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,17 +61,17 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 9,
     "feels_like": 6,
-    "wind_mph": 14,
+    "wind_mph": 13,
     "gust_mph": null,
-    "wind_dir": "SW",
-    "wind_deg": 220,
-    "rain_mm": 0.2,
+    "wind_dir": "SSW",
+    "wind_deg": 210,
+    "rain_mm": 0.0,
     "rain_now": true,
     "pressure_hpa": 1015,
     "humidity": 93,
     "condition": "Light rain",
     "glyph": "rain",
-    "observed_at": "2026-12-14T05:00:00+00:00",
-    "outlook": "Now: South-west wind 12 mph; visibility good; a little cloud at 2000 ft. At times: Visibility moderate, 8000 m; light rain. Possibly, at times: Visibility moderate, 6000 m; broken cloud at 600 ft."
+    "observed_at": "2026-12-14T05:20:00+00:00",
+    "outlook": "Now: South-west wind 12 mph; visibility good; a little cloud at 2000 ft. At times: Visibility moderate, 8000 m; light rain. Possibly, at times: Visibility moderate, 6000 m; broken cloud at 700 ft. Possibly, at times: Broken cloud at 1500 ft."
   }
 }
