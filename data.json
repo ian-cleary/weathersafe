@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:59:51.457809+00:00",
+  "updated_at": "2026-12-15T09:14:50.581465+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "The 06:30 sailing from Stromness to Scrabster will now depart at the later time of 08:30. ETA in Scrabster is 10:15, subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-15T09:00:02.827370+00:00",
+      "checked_at": "2026-12-15T09:14:57.498830+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,23 +34,23 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.87,
+      "hs_m": 0.97,
       "tpeak_s": 4.7,
-      "tz_s": 3.9,
-      "dir_deg": 170,
+      "tz_s": 4.0,
+      "dir_deg": 188,
       "dir": "S",
       "sea_temp_c": 9.55,
-      "observed_at": "2026-12-15T08:00:00+00:00",
-      "checked_at": "2026-12-15T09:00:11.632266+00:00",
+      "observed_at": "2026-12-15T08:30:00+00:00",
+      "checked_at": "2026-12-15T09:15:02.179041+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 4.2,
+      "rain_36h_mm": 3.8,
       "month_mm": 57.4,
-      "observed_at": "2026-12-15T08:00:00+00:00",
-      "checked_at": "2026-12-15T09:00:13.012451+00:00",
+      "observed_at": "2026-12-15T09:00:00+00:00",
+      "checked_at": "2026-12-15T09:15:03.647244+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,10 +61,10 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 13,
     "feels_like": 13,
-    "wind_mph": 10,
+    "wind_mph": 9,
     "gust_mph": null,
-    "wind_dir": "SSW",
-    "wind_deg": 200,
+    "wind_dir": "S",
+    "wind_deg": 190,
     "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1018,
