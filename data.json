@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:29:56.866642+00:00",
+  "updated_at": "2026-12-15T15:44:49.782475+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "The 06:30 sailing from Stromness to Scrabster will now depart at the later time of 08:30. ETA in Scrabster is 10:15, subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-15T15:30:22.732704+00:00",
+      "checked_at": "2026-12-15T15:45:01.369533+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.55,
       "observed_at": "2026-12-15T15:00:00+00:00",
-      "checked_at": "2026-12-15T15:30:26.068980+00:00",
+      "checked_at": "2026-12-15T15:45:04.758295+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 1.8,
       "month_mm": 57.4,
       "observed_at": "2026-12-15T13:00:00+00:00",
-      "checked_at": "2026-12-15T15:30:27.423616+00:00",
+      "checked_at": "2026-12-15T15:45:06.257476+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
