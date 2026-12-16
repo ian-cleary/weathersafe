@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:59:49.856600+00:00",
+  "updated_at": "2026-12-16T08:14:49.854618+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "Due to forecasted sea conditions, M.V Hamnavoe will operate to the scheduled timetable with minor delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-16T08:00:05.085898+00:00",
+      "checked_at": "2026-12-16T08:15:26.403963+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.55,
       "observed_at": "2026-12-16T07:30:00+00:00",
-      "checked_at": "2026-12-16T08:00:10.955155+00:00",
+      "checked_at": "2026-12-16T08:15:31.462970+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 1.2,
       "month_mm": 59.0,
-      "observed_at": "2026-12-16T07:00:00+00:00",
-      "checked_at": "2026-12-16T08:00:12.279894+00:00",
+      "observed_at": "2026-12-16T08:00:00+00:00",
+      "checked_at": "2026-12-16T08:15:32.842227+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,13 +65,13 @@
     "gust_mph": null,
     "wind_dir": "SSW",
     "wind_deg": 210,
-    "rain_mm": 0.0,
-    "rain_now": false,
+    "rain_mm": null,
+    "rain_now": true,
     "pressure_hpa": 1008,
     "humidity": 82,
     "condition": "Rain",
     "glyph": "rain",
     "observed_at": "2026-12-16T08:00:00+00:00",
-    "outlook": "Now: South-south-west wind 17 mph; visibility good; scattered cloud at 2000 ft. Becoming: West-north-west wind 6 mph. At times: Visibility moderate, 6000 m; rain; broken cloud at 1000 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 400 ft."
+    "outlook": "Now: South-south-west wind 20 mph; visibility good; scattered cloud at 2000 ft. Becoming: West-north-west wind 6 mph. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Visibility poor, only 2500 m; heavy rain; broken cloud at 400 ft."
   }
 }
