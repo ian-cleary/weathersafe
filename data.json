@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:44:48.886929+00:00",
+  "updated_at": "2026-12-17T00:59:50.756770+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -16,13 +16,13 @@
     "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-17T00:20:00+00:00",
+    "observed_at": "2026-12-17T01:00:00+00:00",
     "outlook": "Now: South-south-west wind 10 mph; visibility good; a little cloud at 2000 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted sea conditions, M.V Hamnavoe will operate to the scheduled timetable with minor delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-17T00:45:24.646609+00:00",
+      "checked_at": "2026-12-17T01:00:05.705720+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 1.15,
-      "tpeak_s": 6.5,
+      "hs_m": 1.18,
+      "tpeak_s": 6.1,
       "tz_s": 3.9,
-      "dir_deg": 159,
+      "dir_deg": 153,
       "dir": "SSE",
       "sea_temp_c": 9.25,
-      "observed_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-17T00:45:28.089355+00:00",
+      "observed_at": "2026-12-17T00:30:00+00:00",
+      "checked_at": "2026-12-17T01:00:11.768077+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 0.0,
       "month_mm": 59.0,
       "observed_at": "2026-12-17T00:00:00+00:00",
-      "checked_at": "2026-12-17T00:45:29.555345+00:00",
+      "checked_at": "2026-12-17T01:00:13.303633+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -60,18 +60,18 @@
     "confidence": "Medium",
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 5,
-    "feels_like": 1,
-    "wind_mph": 12,
+    "feels_like": 2,
+    "wind_mph": 9,
     "gust_mph": null,
     "wind_dir": "SSW",
     "wind_deg": 210,
-    "rain_mm": null,
+    "rain_mm": 0.0,
     "rain_now": false,
-    "pressure_hpa": 1009,
+    "pressure_hpa": 1008,
     "humidity": 100,
     "condition": "Fog",
     "glyph": "fog",
-    "observed_at": "2026-12-17T00:20:00+00:00",
+    "observed_at": "2026-12-17T01:00:00+00:00",
     "outlook": "Now: South-west wind 5 mph; visibility good; scattered cloud at 3000 ft. At times: Visibility moderate, 6000 m. Possibly, at times: Visibility poor, only 900 m; fog. Possibly, at times: Visibility poor, only 1200 m; mist; broken cloud at 400 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph; broken cloud at 800 ft."
   }
 }
