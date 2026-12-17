@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:59:51.278914+00:00",
+  "updated_at": "2026-12-17T15:14:52.945109+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted sea conditions, M.V Hamnavoe will operate to the scheduled timetable with minor delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-17T14:59:59.018936+00:00",
+      "checked_at": "2026-12-17T15:15:11.237083+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO TRAVEL* Due to the forecast of adverse weather conditions this evening, the following sailings have been brought forward: Thursday \u2013 17/12/2026 Scheduled sailing 17:00 from St Margaret\u2019s Hope will now sail at 16:00.\u2026",
-      "checked_at": "2026-12-17T14:45:00.516174+00:00",
+      "checked_at": "2026-12-17T15:15:16.736719+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.25,
       "observed_at": "2026-12-17T14:30:00+00:00",
-      "checked_at": "2026-12-17T15:00:30.422237+00:00",
+      "checked_at": "2026-12-17T15:15:18.560086+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.2,
       "month_mm": 59.0,
-      "observed_at": "2026-12-17T14:00:00+00:00",
-      "checked_at": "2026-12-17T15:00:31.884136+00:00",
+      "observed_at": "2026-12-17T15:00:00+00:00",
+      "checked_at": "2026-12-17T15:15:20.671749+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
