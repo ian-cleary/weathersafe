@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:59:50.350242+00:00",
+  "updated_at": "2026-12-17T03:14:49.612579+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "Due to forecasted sea conditions, M.V Hamnavoe will operate to the scheduled timetable with minor delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-17T02:59:59.731041+00:00",
+      "checked_at": "2026-12-17T03:15:02.273558+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.3,
       "observed_at": "2026-12-17T02:30:00+00:00",
-      "checked_at": "2026-12-17T03:00:09.720746+00:00",
+      "checked_at": "2026-12-17T03:15:07.181464+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.2,
       "month_mm": 59.0,
-      "observed_at": "2026-12-17T02:00:00+00:00",
-      "checked_at": "2026-12-17T03:00:11.606439+00:00",
+      "observed_at": "2026-12-17T03:00:00+00:00",
+      "checked_at": "2026-12-17T03:15:08.871607+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -63,15 +63,15 @@
     "feels_like": 1,
     "wind_mph": 12,
     "gust_mph": null,
-    "wind_dir": "SSW",
-    "wind_deg": 200,
+    "wind_dir": "S",
+    "wind_deg": 190,
     "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1008,
     "humidity": 100,
     "condition": "Fog",
     "glyph": "fog",
-    "observed_at": "2026-12-17T02:20:00+00:00",
+    "observed_at": "2026-12-17T03:00:00+00:00",
     "outlook": "Now: South-west wind 5 mph; visibility good; scattered cloud at 3000 ft. At times: Visibility poor, only 1200 m; mist; broken cloud at 200 ft. Possibly, at times: South-south-west wind 17 mph, gusting 29 mph. Possibly, at times: Broken cloud at 800 ft."
   }
 }
