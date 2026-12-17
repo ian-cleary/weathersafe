@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:59:50.297001+00:00",
+  "updated_at": "2026-12-17T00:14:50.617776+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "Due to forecasted sea conditions, M.V Hamnavoe will operate to the scheduled timetable with minor delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-16T23:59:58.701076+00:00",
+      "checked_at": "2026-12-17T00:15:10.407128+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "S",
       "sea_temp_c": 9.2,
       "observed_at": "2026-12-16T23:30:00+00:00",
-      "checked_at": "2026-12-17T00:00:08.615347+00:00",
+      "checked_at": "2026-12-17T00:15:13.637578+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.0,
       "month_mm": 59.0,
-      "observed_at": "2026-12-16T23:00:00+00:00",
-      "checked_at": "2026-12-17T00:00:10.480877+00:00",
+      "observed_at": "2026-12-17T00:00:00+00:00",
+      "checked_at": "2026-12-17T00:15:15.017499+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
