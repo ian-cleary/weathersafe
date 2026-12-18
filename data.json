@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:00:20.474389+00:00",
+  "updated_at": "2026-12-18T22:15:41.451890+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings will operate with weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-18T22:00:43.306709+00:00",
+      "checked_at": "2026-12-18T22:16:02.258959+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.35,
       "observed_at": "2026-12-18T21:30:00+00:00",
-      "checked_at": "2026-12-18T22:00:46.883832+00:00",
+      "checked_at": "2026-12-18T22:16:05.318114+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.0,
       "month_mm": 59.2,
-      "observed_at": "2026-12-18T21:00:00+00:00",
-      "checked_at": "2026-12-18T22:00:48.053186+00:00",
+      "observed_at": "2026-12-18T22:00:00+00:00",
+      "checked_at": "2026-12-18T22:16:06.546805+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -59,19 +59,19 @@
     "source": "Humberside Airport",
     "confidence": "Medium",
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
-    "temp": 7,
-    "feels_like": 3,
+    "temp": 8,
+    "feels_like": 4,
     "wind_mph": 17,
     "gust_mph": null,
     "wind_dir": "S",
-    "wind_deg": 190,
+    "wind_deg": 180,
     "rain_mm": 0.0,
     "rain_now": false,
-    "pressure_hpa": 986,
-    "humidity": 100,
+    "pressure_hpa": 985,
+    "humidity": 93,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-18T20:00:00+00:00",
+    "observed_at": "2026-12-18T22:00:00+00:00",
     "outlook": "Now: South wind 16 mph; visibility good; a little cloud at 1600 ft. Possibly, at times: Broken cloud at 800 ft. At times: South-south-east wind 17 mph, gusting 32 mph; visibility moderate, 7000 m; rain. Possibly, at times: Visibility moderate, 4000 m; broken cloud at 800 ft."
   }
 }
