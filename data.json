@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:00:07.557589+00:00",
+  "updated_at": "2026-12-18T07:15:01.533431+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Light rain",
     "glyph": "rain",
     "observed_at": "2026-12-18T07:00:00+00:00",
-    "outlook": "Now: South-south-east wind 25 mph, gusting 41 mph; visibility good; scattered cloud at 2000 ft. Becoming: South wind 18 mph, gusting 30 mph. At times: Visibility moderate, 7000 m; light rain; broken cloud at 1400 ft. Possibly, at times: Visibility moderate, 5000 m; rain; broken cloud at 800 ft. Possibly, at times: Visibility moderate, 6000 m; showers.",
+    "outlook": null,
     "ferries": {
       "status": "normal",
       "detail": null,
       "notice_updated": null,
-      "checked_at": "2026-12-18T07:00:46.314914+00:00",
+      "checked_at": "2026-12-18T07:15:34.646611+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
-      "status": "normal",
-      "detail": null,
-      "checked_at": "2026-12-18T07:00:48.625278+00:00",
+      "status": "disrupted",
+      "detail": "*DISRUPTION TO TRAVEL* Friday \u2013 18/12/2026 Due to the adverse weather conditions this morning, the morning sailings may be slightly delayed, please check-in at normal times. We apologise for any inconvenience.",
+      "checked_at": "2026-12-18T07:15:37.022957+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.1,
       "observed_at": "2026-12-18T06:30:00+00:00",
-      "checked_at": "2026-12-18T07:00:50.247323+00:00",
+      "checked_at": "2026-12-18T07:15:38.340907+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.2,
       "month_mm": 59.2,
-      "observed_at": "2026-12-18T06:00:00+00:00",
-      "checked_at": "2026-12-18T07:00:51.736479+00:00",
+      "observed_at": "2026-12-18T07:00:00+00:00",
+      "checked_at": "2026-12-18T07:15:39.784049+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,7 +65,7 @@
     "gust_mph": null,
     "wind_dir": "SSE",
     "wind_deg": 160,
-    "rain_mm": null,
+    "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 989,
     "humidity": 87,
