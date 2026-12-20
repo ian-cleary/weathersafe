@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:14:49.445742+00:00",
+  "updated_at": "2026-12-20T16:29:50.874705+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,7 +22,7 @@
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-20T16:15:04.465274+00:00",
+      "checked_at": "2026-12-20T16:30:19.494894+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -34,14 +34,14 @@
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.92,
-      "tpeak_s": 7.7,
+      "hs_m": 0.87,
+      "tpeak_s": 8.0,
       "tz_s": 4.6,
-      "dir_deg": 97,
-      "dir": "E",
+      "dir_deg": 107,
+      "dir": "ESE",
       "sea_temp_c": 9.1,
-      "observed_at": "2026-12-20T15:30:00+00:00",
-      "checked_at": "2026-12-20T16:15:09.246990+00:00",
+      "observed_at": "2026-12-20T16:00:00+00:00",
+      "checked_at": "2026-12-20T16:30:25.579713+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 6.0,
       "month_mm": 59.2,
       "observed_at": "2026-12-20T16:00:00+00:00",
-      "checked_at": "2026-12-20T16:15:10.521375+00:00",
+      "checked_at": "2026-12-20T16:30:26.886107+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -60,18 +60,18 @@
     "confidence": "Medium",
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 7,
-    "feels_like": 4,
-    "wind_mph": 9,
+    "feels_like": 5,
+    "wind_mph": 8,
     "gust_mph": null,
     "wind_dir": "NW",
-    "wind_deg": 320,
+    "wind_deg": 310,
     "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1000,
     "humidity": 93,
-    "condition": "Clear",
-    "glyph": "clear",
-    "observed_at": "2026-12-20T16:00:00+00:00",
+    "condition": "Cloudy",
+    "glyph": "cloud",
+    "observed_at": "2026-12-20T16:20:00+00:00",
     "outlook": "Now: North-north-west wind 10 mph; visibility good; scattered cloud at 3500 ft. At times: Broken cloud at 900 ft. Possibly, at times: Visibility moderate, 6000 m; rain."
   }
 }
