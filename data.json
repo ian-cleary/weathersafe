@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:44:49.850591+00:00",
+  "updated_at": "2026-12-20T04:59:49.746854+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -12,36 +12,36 @@
     "wind_deg": 350,
     "rain_mm": null,
     "rain_now": false,
-    "pressure_hpa": 990,
+    "pressure_hpa": 991,
     "humidity": 93,
     "condition": "Cloudy",
     "glyph": "cloud",
-    "observed_at": "2026-12-20T04:20:00+00:00",
+    "observed_at": "2026-12-20T05:00:00+00:00",
     "outlook": "Now: North-north-east wind 9 mph; visibility good; broken cloud at 2000 ft. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 300 ft. Becoming: North-north-west wind 21 mph, gusting 35 mph. Possibly, at times: Visibility moderate, 8000 m; light showers.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with minor weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-20T04:45:03.204406+00:00",
+      "checked_at": "2026-12-20T04:59:57.112265+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO SAILINGS* Sunday 20/12/2026 Due to the current weather forecasts the following sailings have now been CANCELLED: The 0745 sailing from St Margaret\u2019s Hope The 0930 sailing from Gills Bay We apologise for any inconvenience.",
-      "checked_at": "2026-12-20T04:45:05.464763+00:00",
+      "checked_at": "2026-12-20T05:00:03.561295+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 1.67,
-      "tpeak_s": 8.0,
-      "tz_s": 6.0,
-      "dir_deg": 132,
-      "dir": "SE",
-      "sea_temp_c": 9.35,
-      "observed_at": "2026-12-20T04:00:00+00:00",
-      "checked_at": "2026-12-20T04:45:06.582802+00:00",
+      "hs_m": 1.7,
+      "tpeak_s": 8.7,
+      "tz_s": 6.2,
+      "dir_deg": 155,
+      "dir": "SSE",
+      "sea_temp_c": 9.3,
+      "observed_at": "2026-12-20T04:30:00+00:00",
+      "checked_at": "2026-12-20T05:00:04.466488+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 4.2,
       "month_mm": 59.2,
       "observed_at": "2026-12-20T04:00:00+00:00",
-      "checked_at": "2026-12-20T04:45:07.866494+00:00",
+      "checked_at": "2026-12-20T05:00:05.786883+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,7 +61,7 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 4,
     "feels_like": 4,
-    "wind_mph": 1,
+    "wind_mph": 2,
     "gust_mph": null,
     "wind_dir": "Variable",
     "wind_deg": null,
@@ -71,7 +71,7 @@
     "humidity": 100,
     "condition": "Fog",
     "glyph": "fog",
-    "observed_at": "2026-12-20T04:20:00+00:00",
+    "observed_at": "2026-12-20T05:00:00+00:00",
     "outlook": "Now: North-north-west wind 5 mph; visibility good; a little cloud at 3500 ft. At times: Visibility moderate, 3000 m; mist. Possibly, at times: Visibility poor, only 300 m; fog."
   }
 }
