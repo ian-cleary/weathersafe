@@ -1,15 +1,28 @@
 {
-  "updated_at": "2026-12-20T12:59:57.308843+00:00",
+  "updated_at": "2026-12-20T13:14:49.250870+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
-    "outlook": null,
+    "temp": 5,
+    "feels_like": -1,
+    "wind_mph": 24,
+    "gust_mph": null,
+    "wind_dir": "NNW",
+    "wind_deg": 340,
+    "rain_mm": null,
+    "rain_now": false,
+    "pressure_hpa": 1001,
+    "humidity": 81,
+    "condition": "Cloudy",
+    "glyph": "cloud",
+    "observed_at": "2026-12-20T13:00:00+00:00",
+    "outlook": "Now: North wind 23 mph, gusting 35 mph; visibility good; scattered cloud at 2800 ft. Possibly, at times: Visibility moderate, 7000 m; showers. Becoming: North-west wind 12 mph.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-20T13:00:29.654896+00:00",
+      "checked_at": "2026-12-20T13:15:25.244714+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
@@ -28,16 +41,16 @@
       "dir": "ESE",
       "sea_temp_c": 9.1,
       "observed_at": "2026-12-20T12:30:00+00:00",
-      "checked_at": "2026-12-20T13:00:34.620966+00:00",
+      "checked_at": "2026-12-20T13:15:31.112021+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 5.6,
+      "rain_36h_mm": 5.8,
       "month_mm": 59.2,
-      "observed_at": "2026-12-20T12:00:00+00:00",
-      "checked_at": "2026-12-20T13:00:36.223428+00:00",
+      "observed_at": "2026-12-20T13:00:00+00:00",
+      "checked_at": "2026-12-20T13:15:32.914604+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
