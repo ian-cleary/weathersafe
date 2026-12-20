@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:00:01.895456+00:00",
+  "updated_at": "2026-12-20T02:14:59.907024+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Light rain",
     "glyph": "rain",
     "observed_at": "2026-12-20T02:00:00+00:00",
-    "outlook": "Now: East-north-east wind 9 mph; visibility good; broken cloud at 2000 ft. Becoming: North-north-west wind 12 mph. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 300 ft. Becoming: North-north-west wind 23 mph, gusting 40 mph.",
+    "outlook": "Now: North-north-east wind 9 mph; visibility good; broken cloud at 2000 ft. At times: Visibility moderate, 6000 m; rain; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 300 ft. Becoming: North-north-west wind 21 mph, gusting 35 mph. Possibly, at times: Visibility moderate, 8000 m; light showers.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with minor weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-20T02:00:41.724491+00:00",
+      "checked_at": "2026-12-20T02:15:39.583790+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO SAILINGS* Sunday 20/12/2026 Due to the current weather forecasts the following sailings have now been CANCELLED: The 0745 sailing from St Margaret\u2019s Hope The 0930 sailing from Gills Bay We apologise for any inconvenience.",
-      "checked_at": "2026-12-20T02:00:43.972008+00:00",
+      "checked_at": "2026-12-20T02:15:42.744004+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.15,
       "observed_at": "2026-12-20T01:30:00+00:00",
-      "checked_at": "2026-12-20T02:00:45.208161+00:00",
+      "checked_at": "2026-12-20T02:15:43.983411+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 3.6,
       "month_mm": 59.2,
-      "observed_at": "2026-12-20T01:00:00+00:00",
-      "checked_at": "2026-12-20T02:00:46.678089+00:00",
+      "observed_at": "2026-12-20T02:00:00+00:00",
+      "checked_at": "2026-12-20T02:15:45.376767+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,7 +65,7 @@
     "gust_mph": null,
     "wind_dir": "Variable",
     "wind_deg": null,
-    "rain_mm": 0.0,
+    "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 986,
     "humidity": 100,
