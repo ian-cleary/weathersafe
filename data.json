@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:59:49.534311+00:00",
+  "updated_at": "2026-12-20T00:14:53.081034+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with minor weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-19T23:59:57.759494+00:00",
+      "checked_at": "2026-12-20T00:15:44.645599+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO SAILINGS* Sunday 20/12/2026 Due to the current weather forecasts the following sailings have now been CANCELLED: The 0745 sailing from St Margaret\u2019s Hope The 0930 sailing from Gills Bay We apologise for any inconvenience.",
-      "checked_at": "2026-12-20T00:00:03.186115+00:00",
+      "checked_at": "2026-12-20T00:15:46.752228+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,16 +41,16 @@
       "dir": "SSE",
       "sea_temp_c": 9.1,
       "observed_at": "2026-12-19T23:30:00+00:00",
-      "checked_at": "2026-12-20T00:00:04.567861+00:00",
+      "checked_at": "2026-12-20T00:15:47.866764+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 1.8,
+      "rain_36h_mm": 2.0,
       "month_mm": 59.2,
-      "observed_at": "2026-12-19T23:00:00+00:00",
-      "checked_at": "2026-12-20T00:00:06.354672+00:00",
+      "observed_at": "2026-12-20T00:00:00+00:00",
+      "checked_at": "2026-12-20T00:15:49.323882+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,13 +65,13 @@
     "gust_mph": null,
     "wind_dir": "Variable",
     "wind_deg": null,
-    "rain_mm": 0.0,
+    "rain_mm": null,
     "rain_now": false,
     "pressure_hpa": 985,
     "humidity": 93,
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-20T00:00:00+00:00",
-    "outlook": "Now: North wind 5 mph; visibility moderate, 6000 m; a little cloud at 3500 ft. At times: Visibility moderate, 3000 m; mist. Possibly, at times: Visibility poor, only 300 m; fog."
+    "outlook": "Now: North wind 5 mph; visibility good; a little cloud at 3500 ft. At times: Visibility moderate, 3000 m; mist. Possibly, at times: Visibility poor, only 300 m; fog."
   }
 }
