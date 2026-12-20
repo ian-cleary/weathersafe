@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:59:53.513470+00:00",
+  "updated_at": "2026-12-20T01:14:52.192973+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings will operate with minor weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-20T01:00:23.736672+00:00",
+      "checked_at": "2026-12-20T01:15:34.960178+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO SAILINGS* Sunday 20/12/2026 Due to the current weather forecasts the following sailings have now been CANCELLED: The 0745 sailing from St Margaret\u2019s Hope The 0930 sailing from Gills Bay We apologise for any inconvenience.",
-      "checked_at": "2026-12-20T01:00:28.906551+00:00",
+      "checked_at": "2026-12-20T01:15:37.493295+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,16 +41,16 @@
       "dir": "SE",
       "sea_temp_c": 9.1,
       "observed_at": "2026-12-20T00:30:00+00:00",
-      "checked_at": "2026-12-20T01:00:30.337323+00:00",
+      "checked_at": "2026-12-20T01:15:40.407895+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 2.2,
+      "rain_36h_mm": 3.4,
       "month_mm": 59.2,
-      "observed_at": "2026-12-20T00:00:00+00:00",
-      "checked_at": "2026-12-20T01:00:31.665428+00:00",
+      "observed_at": "2026-12-20T01:00:00+00:00",
+      "checked_at": "2026-12-20T01:15:42.416151+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
