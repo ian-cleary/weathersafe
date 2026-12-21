@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T21:14:50.867097+00:00",
+  "updated_at": "2026-12-21T21:29:51.599945+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
     "confidence_reason": "Wick Airport, about 20 miles away, official but no rainfall amounts",
     "temp": 5,
     "feels_like": 2,
-    "wind_mph": 8,
+    "wind_mph": 7,
     "gust_mph": null,
     "wind_dir": "S",
     "wind_deg": 190,
@@ -16,32 +16,32 @@
     "humidity": 87,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2026-12-21T21:00:00+00:00",
+    "observed_at": "2026-12-21T21:20:00+00:00",
     "outlook": "Now: South wind 9 mph; visibility good; a little cloud at 2500 ft.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings may be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-21T21:15:06.300403+00:00",
+      "checked_at": "2026-12-21T21:30:08.581716+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*ADVANCE NOTICE OF POTENTIAL DISRUPTION TO TRAVEL* Wednesday 23/12/26 & Thursday 24/12/26 The latest weather forecasts suggest that there could be interruption to sailings on Wednesday and Thursday this week, the current forecasts\u2026",
-      "checked_at": "2026-12-21T21:15:12.441267+00:00",
+      "checked_at": "2026-12-21T21:30:10.903265+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 1.24,
-      "tpeak_s": 6.5,
-      "tz_s": 4.4,
-      "dir_deg": 150,
-      "dir": "SSE",
+      "hs_m": 1.13,
+      "tpeak_s": 6.9,
+      "tz_s": 4.1,
+      "dir_deg": 138,
+      "dir": "SE",
       "sea_temp_c": 9.1,
-      "observed_at": "2026-12-21T20:30:00+00:00",
-      "checked_at": "2026-12-21T21:15:13.606468+00:00",
+      "observed_at": "2026-12-21T21:00:00+00:00",
+      "checked_at": "2026-12-21T21:30:12.269740+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 4.8,
       "month_mm": 64.4,
       "observed_at": "2026-12-21T21:00:00+00:00",
-      "checked_at": "2026-12-21T21:15:14.827070+00:00",
+      "checked_at": "2026-12-21T21:30:13.788687+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
