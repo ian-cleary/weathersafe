@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:29:52.319677+00:00",
+  "updated_at": "2026-12-21T13:44:49.700869+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings may be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-21T13:30:01.042615+00:00",
+      "checked_at": "2026-12-21T13:45:04.759222+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*ADVANCE NOTICE OF POTENTIAL DISRUPTION TO TRAVEL* Wednesday 23/12/26 & Friday 24/12/26 The latest weather forecasts suggest that there could be interruption to sailings on Wednesday and Thursday this week, the current forecasts\u2026",
-      "checked_at": "2026-12-21T13:30:04.194666+00:00",
+      "checked_at": "2026-12-21T13:45:07.249545+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,16 +41,16 @@
       "dir": "S",
       "sea_temp_c": 9.1,
       "observed_at": "2026-12-21T13:00:00+00:00",
-      "checked_at": "2026-12-21T13:30:05.792443+00:00",
+      "checked_at": "2026-12-21T13:45:09.200204+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 3.6,
+      "rain_36h_mm": 4.0,
       "month_mm": 64.4,
       "observed_at": "2026-12-21T13:00:00+00:00",
-      "checked_at": "2026-12-21T13:30:07.050212+00:00",
+      "checked_at": "2026-12-21T13:45:11.113006+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Light rain",
     "glyph": "rain",
     "observed_at": "2026-12-21T13:20:00+00:00",
-    "outlook": "Now: South wind 13 mph; visibility good; scattered cloud at 2500 ft. Possibly, at times: Visibility moderate, 7000 m; rain. At times: Visibility moderate, 6000 m; rain; broken cloud at 1300 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 600 ft. Possibly, at times: South wind 17 mph, gusting 29 mph. Becoming: West-north-west wind 14 mph."
+    "outlook": "Now: South wind 13 mph; visibility good; scattered cloud at 2500 ft. Possibly, at times: South wind 17 mph, gusting 29 mph. Possibly, at times: Visibility moderate, 7000 m; rain. At times: Visibility moderate, 6000 m; rain; broken cloud at 1300 ft. Possibly, at times: Visibility moderate, 3000 m; heavy rain; broken cloud at 600 ft. Becoming: West-north-west wind 14 mph."
   }
 }
