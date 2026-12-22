@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:59:50.919207+00:00",
+  "updated_at": "2026-12-22T10:14:51.142228+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings may be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-22T10:00:29.997879+00:00",
+      "checked_at": "2026-12-22T10:15:18.711847+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*AMENDED SAILINGS* Wednesday 23/12/26 We will be operating to an amended timetable on Wednesday afternoon 23/12/26 due to the forecasted weather: The morning run is expected to be operating as per the regular timetable. Scheduled\u2026",
-      "checked_at": "2026-12-22T10:00:36.595797+00:00",
+      "checked_at": "2026-12-22T10:15:24.084004+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 8.95,
       "observed_at": "2026-12-22T09:30:00+00:00",
-      "checked_at": "2026-12-22T10:00:37.656366+00:00",
+      "checked_at": "2026-12-22T10:15:26.741582+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 4.2,
       "month_mm": 65.2,
-      "observed_at": "2026-12-22T09:00:00+00:00",
-      "checked_at": "2026-12-22T10:00:38.894721+00:00",
+      "observed_at": "2026-12-22T10:00:00+00:00",
+      "checked_at": "2026-12-22T10:15:28.134794+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -65,7 +65,7 @@
     "gust_mph": null,
     "wind_dir": "W",
     "wind_deg": 260,
-    "rain_mm": null,
+    "rain_mm": 0.0,
     "rain_now": false,
     "pressure_hpa": 1007,
     "humidity": 93,
