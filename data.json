@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:59:55.698559+00:00",
+  "updated_at": "2026-12-22T20:14:49.909415+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-22T20:00:00+00:00",
-    "outlook": "Now: South-west wind 10 mph; visibility good; scattered cloud at 4000 ft. Becoming: South wind 17 mph, gusting 29 mph. At times: Visibility moderate, 7000 m; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 4000 m; broken cloud at 800 ft.",
+    "outlook": "Now: South-south-west wind 12 mph; visibility good; scattered cloud at 4000 ft. At times: Visibility moderate, 7000 m; broken cloud at 1200 ft. At times: South wind 17 mph, gusting 29 mph. Possibly, at times: Visibility moderate, 4000 m; broken cloud at 800 ft. Possibly, at times: South wind 23 mph, gusting 40 mph.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings are currently under review with a high probability of cancellation.",
       "notice_updated": null,
-      "checked_at": "2026-12-22T20:00:07.622115+00:00",
+      "checked_at": "2026-12-22T20:15:22.658168+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*AMENDED SAILINGS* Wednesday 23/12/26 We will be operating to an amended timetable on Wednesday afternoon 23/12/26 due to the forecasted weather: The morning run is expected to be operating as per the regular timetable. Scheduled\u2026",
-      "checked_at": "2026-12-22T20:00:10.074938+00:00",
+      "checked_at": "2026-12-22T20:15:24.702744+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SSE",
       "sea_temp_c": 9.0,
       "observed_at": "2026-12-22T19:30:00+00:00",
-      "checked_at": "2026-12-22T20:00:11.209744+00:00",
+      "checked_at": "2026-12-22T20:15:25.692691+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 4.4,
       "month_mm": 65.2,
-      "observed_at": "2026-12-22T19:00:00+00:00",
-      "checked_at": "2026-12-22T20:00:12.520558+00:00",
+      "observed_at": "2026-12-22T20:00:00+00:00",
+      "checked_at": "2026-12-22T20:15:26.949841+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-22T20:00:00+00:00",
-    "outlook": "Now: South-west wind 9 mph; visibility good; a little cloud at 4000 ft. At times: Visibility moderate, 8000 m; light rain. Possibly, at times: South-west wind 21 mph, gusting 32 mph; visibility moderate, 4000 m; rain; broken cloud at 1200 ft."
+    "outlook": "Now: South-south-west wind 14 mph; visibility good; a little cloud at 4000 ft. At times: Visibility moderate, 8000 m; light rain. Possibly, at times: South-west wind 21 mph, gusting 32 mph; visibility moderate, 4000 m; rain. Possibly, at times: South-west wind 21 mph, gusting 32 mph; broken cloud at 800 ft."
   }
 }
