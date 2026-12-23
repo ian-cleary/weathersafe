@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:59:50.073851+00:00",
+  "updated_at": "2026-12-23T16:14:48.644509+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings are under review with a high probability of cancellation.",
       "notice_updated": null,
-      "checked_at": "2026-12-23T16:00:32.937803+00:00",
+      "checked_at": "2026-12-23T16:15:26.480173+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*AMENDED SAILINGS* Wednesday 23/12/26 We will be operating to an amended timetable on Wednesday afternoon 23/12/26 due to the forecasted weather: The morning run is expected to be operating as per the regular timetable. Scheduled\u2026",
-      "checked_at": "2026-12-23T16:00:35.217504+00:00",
+      "checked_at": "2026-12-23T16:15:29.371869+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "S",
       "sea_temp_c": 8.9,
       "observed_at": "2026-12-23T15:30:00+00:00",
-      "checked_at": "2026-12-23T16:00:36.537409+00:00",
+      "checked_at": "2026-12-23T16:15:30.417308+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 4.0,
       "month_mm": 69.4,
-      "observed_at": "2026-12-23T15:00:00+00:00",
-      "checked_at": "2026-12-23T16:00:37.867953+00:00",
+      "observed_at": "2026-12-23T16:00:00+00:00",
+      "checked_at": "2026-12-23T16:15:31.791299+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -59,6 +59,8 @@
     "source": "Humberside Airport",
     "confidence": "Medium",
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
-    "outlook": "Now: West-south-west wind 18 mph, gusting 30 mph; visibility good; scattered cloud at 4000 ft."
+    "outlook": "Now: West-south-west wind 18 mph, gusting 30 mph; visibility good; scattered cloud at 4000 ft.",
+    "rain_mm": 0.0,
+    "rain_now": false
   }
 }
