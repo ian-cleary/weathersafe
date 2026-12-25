@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:59:51.596806+00:00",
+  "updated_at": "2026-12-25T08:14:51.176824+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-25T08:00:00+00:00",
-    "outlook": "Now: South-west wind 12 mph; visibility good; scattered cloud at 2500 ft. Possibly, at times: Visibility moderate, 8000 m; light showers.",
+    "outlook": "Now: South-south-west wind 12 mph; visibility good; a little cloud at 4000 ft. Possibly, at times: Visibility moderate, 7000 m; showers.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings are under review with a high probability of cancellation.",
       "notice_updated": null,
-      "checked_at": "2026-12-25T08:00:14.302671+00:00",
+      "checked_at": "2026-12-25T08:15:09.605236+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2026-12-25T08:00:17.798247+00:00",
+      "checked_at": "2026-12-25T08:15:13.405065+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,16 +41,16 @@
       "dir": "S",
       "sea_temp_c": 9.05,
       "observed_at": "2026-12-25T07:30:00+00:00",
-      "checked_at": "2026-12-25T08:00:19.150695+00:00",
+      "checked_at": "2026-12-25T08:15:14.972316+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
     "rain_check": {
       "station": "Halkirk",
-      "rain_36h_mm": 6.4,
+      "rain_36h_mm": 6.2,
       "month_mm": 77.2,
-      "observed_at": "2026-12-25T07:00:00+00:00",
-      "checked_at": "2026-12-25T08:00:20.762771+00:00",
+      "observed_at": "2026-12-25T08:00:00+00:00",
+      "checked_at": "2026-12-25T08:15:16.759064+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-25T08:00:00+00:00",
-    "outlook": "Now: South-south-west wind 15 mph; visibility good; a little cloud at 4500 ft."
+    "outlook": "Now: South-west wind 15 mph; visibility good; a little cloud at 4500 ft."
   }
 }
