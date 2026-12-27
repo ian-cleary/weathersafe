@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:14:52.977579+00:00",
+  "updated_at": "2026-12-27T23:29:54.984881+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -7,41 +7,41 @@
     "temp": 6,
     "feels_like": 0,
     "wind_mph": 29,
-    "gust_mph": 45,
+    "gust_mph": 41,
     "wind_dir": "W",
-    "wind_deg": 280,
+    "wind_deg": 270,
     "rain_mm": null,
-    "rain_now": false,
+    "rain_now": true,
     "pressure_hpa": 998,
     "humidity": 81,
-    "condition": "Clear",
-    "glyph": "clear",
-    "observed_at": "2026-12-27T23:00:00+00:00",
-    "outlook": "Now: West wind 21 mph, gusting 32 mph; visibility good; a little cloud at 3000 ft. At times: West wind 32 mph, gusting 44 mph; visibility moderate, 6000 m; showers.",
+    "condition": "Light rain",
+    "glyph": "rain",
+    "observed_at": "2026-12-27T23:20:00+00:00",
+    "outlook": "Now: West wind 26 mph, gusting 40 mph; visibility good; a little cloud at 3000 ft. At times: West wind 38 mph, gusting 52 mph; visibility moderate, 7000 m; showers. Possibly, at times: Visibility moderate, 4000 m; heavy showers; broken cloud at 1400 ft.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted adverse weather conditions, all sailings are now cancelled.",
       "notice_updated": null,
-      "checked_at": "2026-12-27T23:15:16.248056+00:00",
+      "checked_at": "2026-12-27T23:30:36.112954+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "disrupted",
       "detail": "*DISRUPTION TO TRAVEL* Due to the forecast of adverse weather conditions, the following sailings are now cancelled: 27/12/2026 Scheduled sailing 17:00 from St Margaret\u2019s Hope \u2013 CANCELLED Scheduled sailing 18:45 from Gills Bay \u2013\u2026",
-      "checked_at": "2026-12-27T23:15:18.620836+00:00",
+      "checked_at": "2026-12-27T23:30:38.193476+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
     "waves": {
-      "hs_m": 0.97,
-      "tpeak_s": 3.4,
-      "tz_s": 3.1,
-      "dir_deg": 285,
-      "dir": "WNW",
-      "sea_temp_c": 9.15,
-      "observed_at": "2026-12-27T22:30:00+00:00",
-      "checked_at": "2026-12-27T23:15:20.122420+00:00",
+      "hs_m": 0.92,
+      "tpeak_s": 2.7,
+      "tz_s": 3.3,
+      "dir_deg": 274,
+      "dir": "W",
+      "sea_temp_c": 9.1,
+      "observed_at": "2026-12-27T23:00:00+00:00",
+      "checked_at": "2026-12-27T23:30:39.301037+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 11.6,
       "month_mm": 82.4,
       "observed_at": "2026-12-27T23:00:00+00:00",
-      "checked_at": "2026-12-27T23:15:21.877879+00:00",
+      "checked_at": "2026-12-27T23:30:40.784433+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,7 +61,7 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 11,
     "feels_like": 11,
-    "wind_mph": 18,
+    "wind_mph": 16,
     "gust_mph": null,
     "wind_dir": "WSW",
     "wind_deg": 240,
@@ -71,7 +71,7 @@
     "humidity": 94,
     "condition": "Cloudy",
     "glyph": "cloud",
-    "observed_at": "2026-12-27T23:00:00+00:00",
-    "outlook": "Now: West-south-west wind 16 mph; visibility good; scattered cloud at 2200 ft. At times: West wind 21 mph, gusting 32 mph. Possibly, at times: Visibility moderate, 7000 m; showers; broken cloud at 1400 ft."
+    "observed_at": "2026-12-27T23:20:00+00:00",
+    "outlook": "Now: West-south-west wind 18 mph; visibility good; scattered cloud at 2200 ft. Possibly, at times: West wind 22 mph, gusting 33 mph; visibility moderate, 7000 m; showers."
   }
 }
