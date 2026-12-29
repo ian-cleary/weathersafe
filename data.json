@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:29:50.915465+00:00",
+  "updated_at": "2026-12-29T12:44:49.660892+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "All PM sailings will be running as per schedule with weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-29T12:29:58.856474+00:00",
+      "checked_at": "2026-12-29T12:45:14.646949+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2026-12-29T12:30:02.670374+00:00",
+      "checked_at": "2026-12-29T12:45:18.044068+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "ESE",
       "sea_temp_c": 9.2,
       "observed_at": "2026-12-29T12:00:00+00:00",
-      "checked_at": "2026-12-29T12:30:05.840678+00:00",
+      "checked_at": "2026-12-29T12:45:19.460521+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -50,7 +50,7 @@
       "rain_36h_mm": 17.6,
       "month_mm": 101.2,
       "observed_at": "2026-12-29T12:00:00+00:00",
-      "checked_at": "2026-12-29T12:30:07.656610+00:00",
+      "checked_at": "2026-12-29T12:45:20.857539+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2026-12-29T12:20:00+00:00",
-    "outlook": "Now: South-west wind 14 mph; visibility good; a little cloud at 3500 ft. Possibly, at times: Visibility moderate, 7000 m; showers. At times: Visibility moderate, 3000 m; heavy showers; broken cloud at 900 ft. Possibly, at times: West-south-west wind 17 mph, gusting 29 mph."
+    "outlook": "Now: South-west wind 14 mph; visibility good; a little cloud at 3500 ft. At times: South-west wind 17 mph, gusting 29 mph. Possibly, at times: Visibility moderate, 7000 m; showers. At times: Visibility moderate, 3000 m; heavy showers; broken cloud at 900 ft."
   }
 }
