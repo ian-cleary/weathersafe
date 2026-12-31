@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:59:50.516799+00:00",
+  "updated_at": "2026-12-31T13:14:51.780904+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Light rain",
     "glyph": "rain",
     "observed_at": "2026-12-31T13:00:00+00:00",
-    "outlook": "Now: West wind 9 mph; visibility good; a little cloud at 3500 ft. At times: Visibility moderate, 6000 m; showers; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; heavy showers. Possibly, at times: West-north-west wind 17 mph, gusting 29 mph.",
+    "outlook": "Now: West wind 10 mph; visibility good; a little cloud at 3500 ft. At times: Visibility moderate, 6000 m; showers; broken cloud at 1200 ft. Possibly, at times: West-north-west wind 17 mph, gusting 29 mph; visibility moderate, 3000 m; heavy showers.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings will be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2026-12-31T12:59:57.933950+00:00",
+      "checked_at": "2026-12-31T13:15:38.413587+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2026-12-31T13:00:00.548351+00:00",
+      "checked_at": "2026-12-31T13:15:41.810659+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "SE",
       "sea_temp_c": 9.0,
       "observed_at": "2026-12-31T12:30:00+00:00",
-      "checked_at": "2026-12-31T13:00:01.995679+00:00",
+      "checked_at": "2026-12-31T13:15:42.985626+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.0,
       "month_mm": 112.4,
-      "observed_at": "2026-12-31T12:00:00+00:00",
-      "checked_at": "2026-12-31T13:00:03.422961+00:00",
+      "observed_at": "2026-12-31T13:00:00+00:00",
+      "checked_at": "2026-12-31T13:15:44.541509+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
