@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:59:55.404402+00:00",
+  "updated_at": "2027-01-01T21:14:53.880167+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings will be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2027-01-01T21:01:10.384483+00:00",
+      "checked_at": "2027-01-01T21:15:14.520443+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2027-01-01T21:01:13.968767+00:00",
+      "checked_at": "2027-01-01T21:15:16.848518+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "E",
       "sea_temp_c": 8.7,
       "observed_at": "2027-01-01T20:30:00+00:00",
-      "checked_at": "2027-01-01T21:01:15.256049+00:00",
+      "checked_at": "2027-01-01T21:15:18.146403+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.6,
       "month_mm": 112.4,
-      "observed_at": "2027-01-01T20:00:00+00:00",
-      "checked_at": "2027-01-01T21:01:16.898547+00:00",
+      "observed_at": "2027-01-01T21:00:00+00:00",
+      "checked_at": "2027-01-01T21:15:19.420789+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -61,17 +61,17 @@
     "confidence_reason": "Humberside Airport, about 15 miles away, official but no rainfall amounts",
     "temp": 1,
     "feels_like": -3,
-    "wind_mph": 9,
+    "wind_mph": 10,
     "gust_mph": null,
     "wind_dir": "WSW",
     "wind_deg": 250,
-    "rain_mm": null,
+    "rain_mm": 0.0,
     "rain_now": false,
-    "pressure_hpa": 988,
+    "pressure_hpa": 989,
     "humidity": 93,
     "condition": "Clear",
     "glyph": "clear",
-    "observed_at": "2027-01-01T20:20:00+00:00",
+    "observed_at": "2027-01-01T21:00:00+00:00",
     "outlook": "Now: West wind 9 mph; visibility good; a little cloud at 4000 ft."
   }
 }
