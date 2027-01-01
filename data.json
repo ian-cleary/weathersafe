@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:59:49.731012+00:00",
+  "updated_at": "2027-01-01T17:14:51.738027+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -17,19 +17,19 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2027-01-01T17:00:00+00:00",
-    "outlook": "Now: North-west wind 10 mph; visibility good; scattered cloud at 2000 ft. At times: Visibility moderate, 7000 m; light showers; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 4000 m; showers; broken cloud at 600 ft.",
+    "outlook": "Now: North-west wind 10 mph; visibility good; scattered cloud at 2000 ft. At times: Visibility moderate, 6000 m; showers; broken cloud at 1200 ft. Possibly, at times: Visibility moderate, 3000 m; heavy showers; broken cloud at 400 ft.",
     "ferries": {
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings will be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2027-01-01T16:59:58.462505+00:00",
+      "checked_at": "2027-01-01T17:15:24.114593+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2027-01-01T17:00:00.312574+00:00",
+      "checked_at": "2027-01-01T17:15:26.982697+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "ESE",
       "sea_temp_c": 8.85,
       "observed_at": "2027-01-01T16:30:00+00:00",
-      "checked_at": "2027-01-01T17:00:01.224358+00:00",
+      "checked_at": "2027-01-01T17:15:27.906848+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.6,
       "month_mm": 112.4,
-      "observed_at": "2027-01-01T16:00:00+00:00",
-      "checked_at": "2027-01-01T17:00:02.295960+00:00",
+      "observed_at": "2027-01-01T17:00:00+00:00",
+      "checked_at": "2027-01-01T17:15:29.016646+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2027-01-01T17:00:00+00:00",
-    "outlook": "Now: West-north-west wind 9 mph; visibility good; a little cloud at 4000 ft. At times: Visibility moderate, 8000 m."
+    "outlook": "Now: North-west wind 9 mph; visibility good; a little cloud at 4000 ft. Possibly, at times: Visibility moderate, 8000 m."
   }
 }
