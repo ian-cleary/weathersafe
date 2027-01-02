@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:59:50.170448+00:00",
+  "updated_at": "2027-01-02T08:14:51.551774+00:00",
   "thurso": {
     "source": "Wick Airport",
     "confidence": "Medium",
@@ -22,14 +22,14 @@
       "status": "disrupted",
       "detail": "Due to forecasted weather conditions, all sailings will be subject to weather related delays.",
       "notice_updated": null,
-      "checked_at": "2027-01-02T08:00:09.516472+00:00",
+      "checked_at": "2027-01-02T08:15:03.665899+00:00",
       "source": "NorthLink Ferries Ops News",
       "url": "https://www.northlinkferries.co.uk/opsnews/"
     },
     "pentland_ferries": {
       "status": "normal",
       "detail": null,
-      "checked_at": "2027-01-02T08:00:11.617755+00:00",
+      "checked_at": "2027-01-02T08:15:05.987848+00:00",
       "source": "Pentland Ferries",
       "url": "https://pentlandferries.co.uk/"
     },
@@ -41,7 +41,7 @@
       "dir": "NW",
       "sea_temp_c": 8.75,
       "observed_at": "2027-01-02T07:30:00+00:00",
-      "checked_at": "2027-01-02T08:00:14.763583+00:00",
+      "checked_at": "2027-01-02T08:15:08.352505+00:00",
       "source": "Orkney SEPA waverider (WaveNet)",
       "url": "https://wavenet.cefas.co.uk/"
     },
@@ -49,8 +49,8 @@
       "station": "Halkirk",
       "rain_36h_mm": 0.6,
       "month_mm": 113.0,
-      "observed_at": "2027-01-02T07:00:00+00:00",
-      "checked_at": "2027-01-02T08:00:16.034882+00:00",
+      "observed_at": "2027-01-02T08:00:00+00:00",
+      "checked_at": "2027-01-02T08:15:09.871461+00:00",
       "source": "SEPA rain gauge, Halkirk",
       "url": "https://rainfall.sepa.org.uk/"
     }
@@ -72,6 +72,6 @@
     "condition": "Clear",
     "glyph": "clear",
     "observed_at": "2027-01-02T08:00:00+00:00",
-    "outlook": "Now: West wind 8 mph; visibility good; a little cloud at 4500 ft. Possibly, at times: Visibility moderate, 6000 m; -shrasn; broken cloud at 1400 ft."
+    "outlook": "Now: West wind 10 mph; visibility good; a little cloud at 4500 ft. At times: Visibility moderate, 6000 m; -shrasn; broken cloud at 1400 ft."
   }
 }
